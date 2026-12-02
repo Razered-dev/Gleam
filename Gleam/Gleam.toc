@@ -1,0 +1,12 @@
+## Interface: 30300
+## Title: Gleam
+## Notes: Personal resource display: glossy HP / resource bars, procs, combo points and Death Knight runes. Settings: /gleam
+## Notes-ruRU: Личный индикатор ресурсов: глянцевые полосы ХП / ресурса, проки, комбопоинты и руны рыцаря смерти. Настройки: /gleam
+## Author: Razered
+## Version: 1.0.5
+## X-License: MIT
+## X-Category: Unit Frames
+## OptionalDeps: LibSharedMedia-3.0, SharedMedia
+## SavedVariables: GleamDB
+
+core.lua
